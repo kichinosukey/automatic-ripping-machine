@@ -11,6 +11,8 @@
     
     - Added method to let users send/submit their correctly identified movies to a new crc64 API (an api key required)
     - Added check for crc64 from remote database
+    - Updated default music CD metadata lookup order in `abcde.conf` to `CDDBMETHOD=musicbrainz,cddb` (MusicBrainz first, then CDDB fallback)
+    - Existing `/etc/arm/config/abcde.conf` files are not auto-migrated; update manually to adopt the new fallback default
 
 ## v2.4.6
  - Updated jquery tablesorter, old version was vulnerable to XSS 

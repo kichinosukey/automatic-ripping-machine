@@ -7,7 +7,7 @@ The default location for this file is `/home/arm/.abcde.conf`
 [Abcde Manual](https://linux.die.net/man/1/abcde) This is the full manual/user-guide covering each of the settings in the abcde.conf file. 
 Here is some of the changes you can make with this file.
 
-  - Metadata provider (default is musicbrainz - **Do not change this unless you know what you're doing** )
+  - Metadata provider order (default is `musicbrainz,cddb` - ARM tries MusicBrainz first, then CDDB as fallback)
   - Output-type
     - 11 to choose from (ogg, mp3**, flac, aac, opus, etc.)
   - Output directory
@@ -19,5 +19,8 @@ Here is some of the changes you can make with this file.
   - Lots of advanced settings
 
 
+
+> Existing installations keep their current `/etc/arm/config/abcde.conf` file and are not auto-overwritten.  
+> To use the new fallback order, update `CDDBMETHOD` manually.
 
 You can view the full file here  [.abcde.conf](https://github.com/automatic-ripping-machine/automatic-ripping-machine/blob/main/setup/.abcde.conf)
